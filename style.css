@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Hiragino Sans", "Yu Gothic", sans-serif;
+  background: linear-gradient(135deg, #f5f0ff, #ffffff);
+  color: #333;
+}
+
+.app {
+  width: 90%;
+  max-width: 620px;
+  margin: 70px auto;
+  padding: 36px 32px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(120, 80, 180, 0.18);
+  border: 1px solid #eadcff;
+}
+
+h1 {
+  margin-top: 0;
+  color: #6f4bb2;
+  font-size: 32px;
+  letter-spacing: 0.04em;
+}
+
+h2 {
+  color: #4a3b66;
+  line-height: 1.5;
+}
+
+p {
+  line-height: 1.7;
+}
+
+.hidden {
+  display: none;
+}
+
+#progress {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #f1e8ff;
+  color: #7a5ac4;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 14px 0;
+  padding: 15px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #5b3f91;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(120, 80, 180, 0.13);
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #efe5ff;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#start-btn,
+#restart-btn {
+  background: linear-gradient(135deg, #9b7be8, #c6a7ff);
+  color: white;
+  font-weight: bold;
+}
+
+#start-btn:hover,
+#restart-btn:hover {
+  background: linear-gradient(135deg, #8c69dd, #b895ff);
+}
